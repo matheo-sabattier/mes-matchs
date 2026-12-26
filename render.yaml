@@ -1,0 +1,15 @@
+# Déploiement Render gratuit (Blueprint).
+# Les données vivent dans PostgreSQL Neon (gratuit), pas sur le disque Render
+# (éphémère en gratuit) : DATABASE_URL est à coller dans le tableau de bord.
+services:
+  - type: web
+    name: mes-matchs
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        sync: false # à renseigner à la main : connection string Neon

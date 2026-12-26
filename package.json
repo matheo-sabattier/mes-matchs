@@ -1,0 +1,15 @@
+{
+  "name": "mes-matchs",
+  "version": "1.0.0",
+  "description": "Mes Matchs — suivi de matchs vus en tribune, import Futbology, amis, Wrapped",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
+  }
+}
